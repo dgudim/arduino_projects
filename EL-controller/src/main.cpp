@@ -44,7 +44,7 @@ enum Effect : uint8_t {
     EFFECT_HALF,
     EFFECT_FADE,
     EFFECT_BREATH,
-    EFFECT_HEARTBEAT,
+    // EFFECT_HEARTBEAT,
     EFFECT_COUNT
 };
 
@@ -156,9 +156,9 @@ static void applyEffect(Bank &bank) {
     case EFFECT_BREATH:
         effectBreath(bank, elapsedMs);
         break;
-    case EFFECT_HEARTBEAT:
-        effectHeartbeat(bank, elapsedMs);
-        break;
+    // case EFFECT_HEARTBEAT:
+    //     effectHeartbeat(bank, elapsedMs);
+    //     break;
     default:
         break;
     }
