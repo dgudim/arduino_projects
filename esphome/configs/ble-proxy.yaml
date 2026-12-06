@@ -16,7 +16,7 @@ api:
     key: !secret ble_proxy__encryption_key
 ota:
   - platform: esphome
-    password: !secret ble_proxy__ota_password
+    encryption:
 
 wifi:
   networks:
@@ -55,5 +55,5 @@ sensor:
       id: sensor_dht_1_temperature
       name: TV room temperature
       filters:
-        - lambda: 'return x - 6.9;' # Compensation
+        - lambda: 'return x - 4.9;' # Compensation
     id: sensor_dht_1
